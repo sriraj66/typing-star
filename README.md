@@ -1,6 +1,8 @@
 
 # Typing Star ⭐
 
+**Live:** https://sriraj66.github.io/typing-star/
+
 Typing Star ⭐ is an interactive web-based typing game designed to improve your typing speed and accuracy. It allows users to practice typing by displaying random sentences within a set time limit, tracks performance, and provides feedback. The game is built with HTML, CSS, and JavaScript, with an engaging and vibrant interface.
 
 ## Features
@@ -22,7 +24,7 @@ Typing Star ⭐ is an interactive web-based typing game designed to improve your
 
 1. Clone the repository to your local machine:
    ```bash
-   git clone https://github.com/your-username/typing-star.git
+   git clone https://github.com/sriraj66/typing-star.git
    ```
 
 2. Open the `index.html` file in a web browser to start playing.
@@ -43,7 +45,7 @@ Typing Star ⭐ is an interactive web-based typing game designed to improve your
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License.
 
 ---
 
@@ -51,6 +53,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 - **Developer**: Sriram Rajagopalan  
 - **Portfolio**: [https://sriraj66.github.io](https://sriraj66.github.io)  
-- **Instagram**: [@sriramrajagopalan](#)  
+- **Instagram**: [@_srii_6](https://www.instagram.com/_srii_6/)
 
 Feel free to reach out with feedback or suggestions! 😊
